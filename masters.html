@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IᑎKᐯIBE</title>
+    <link rel="stylesheet" href="styles\styles.css" />
+    <link rel="stylesheet" href="styles\masters.css" />
+  </head>
+  <body>
+    <header class="page-container">
+      <div class="header-wrapper">
+        <svg
+          class="logo"
+          width="160"
+          height="40"
+          xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="30" font-family="Manrope" fill="white" font-size="40">
+            IᑎKᐯIBE
+          </text>
+        </svg>
+
+        <!-- Бургер-иконка -->
+        <div class="burger" id="burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <!-- Навигация -->
+        <nav class="nav" id="mainNav">
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li>
+              <p class="nav-title mobile" id="mastersToggle">Мастера</p>
+              <a href="masters.html" class="nav-title desktop">Мастера</a>
+              <ul class="sub-menu" id="subMenu">
+                <li class="cell"><a href="katya.html">Мастер Катя</a></li>
+                <li class="cell"><a href="albina.html">Мастер Альбина</a></li>
+                <li class="cell"><a href="denis.html">Мастер Денис</a></li>
+                <li class="cell"><a href="dima.html">Мастер Дима</a></li>
+                <li class="cell">
+                  <a class="mobile" href="masters.html">Подробнее</a>
+                </li>
+              </ul>
+            </li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="background-container">
+        <div class="text-overlay">
+          <section class="welcome">
+            <h1 class="welcome-text">
+              мастера студии
+              <span class="default">IᑎKᐯIBE</span>
+            </h1>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <div class="text page-container">
+      <p>
+        Наши мастера — это не просто профессионалы, а настоящие художники,
+        каждый из которых вкладывает душу в свою работу. Каждый мастер относится
+        к своей работе с уважением и вниманием к деталям, помогая клиентам
+        выразить свою индивидуальность через уникальные тату.
+      </p>
+
+      <p>
+        Мы гордимся командой единомышленников, объединённых любовью к искусству.
+        Они не только создают татуировки, но и помогают клиентам чувствовать
+        себя увереннее, привносить яркость и красоту в их жизнь.
+      </p>
+    </div>
+
+    <div class="master page-container">
+      <div class="container">
+        <div class="card">
+          <img src=".\foto\photo_69_2024-10-15_03-00-32.jpg" />
+          <div class="card-content">
+            <h3>Катя</h3>
+            <p>Vip-Sheyding</p>
+            <a href="katya.html">Портфолио</a>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://inkppl.com/assets/php/files/042024/050424-1436-608.JPG" />
+          <div class="card-content">
+            <h3>Альбина</h3>
+            <p>Реализм</p>
+            <a href="albina.html">Портфолио</a>
+          </div>
+        </div>
+        <div class="card">
+          <img src=".\foto\ve8miazc.png" />
+          <div class="card-content">
+            <h3>Денис</h3>
+            <p>Old School</p>
+            <a href="denis.html">Портфолио</a>
+          </div>
+        </div>
+        <div class="card">
+          <img
+            src="https://inkppl.com/assets/php/files/102023/121023-1744-3035.jpg" />
+          <div class="card-content">
+            <h3>Дима</h3>
+            <p>Графика</p>
+            <a href="dima.html">Портфолио</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text page-container">
+      <p>
+        Каждый мастер в нашей студии — это человек, для которого татуировка
+        является не просто профессией, а миссией и страстью. Готовы доверить
+        свою идею в руки профессионалов? У нас вы найдёте мастера, который
+        воплотит её в реальность!
+      </p>
+    </div>
+
+    <footer class="page-container">
+      <div class="contacts">
+        <svg
+          class="logo"
+          width="160"
+          height="40"
+          xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="30" font-family="Manrope" fill="white" font-size="40">
+            IᑎKᐯIBE
+          </text>
+        </svg>
+        <h1>контакты</h1>
+        <p>Адрес: Академика Высоцкого 9, 906</p>
+        <p>Телефон: +375(29)385-98-65</p>
+        <p>Email: inkvibe@tattoo.com</p>
+      </div>
+      <section class="appointment">
+        <h1>записаться на сеанс</h1>
+        <form id="appointmentForm">
+          <label for="master">ФИО</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Имя и фамилия"
+            required="" />
+          <label for="master">Телефон </label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="Номер телефона"
+            required="" />
+
+          <label for="master">Выбор мастера </label>
+          <select id="master" name="master" required="">
+            <option value="Катя">Катя (Vip-Sheyding)</option>
+            <option value="Альбина">Альбина (Реализм)</option>
+            <option value="Денис">Денис (Old School)</option>
+            <option value="Дима">Дима (Графика)</option>
+          </select>
+
+          <label for="date">Дата </label>
+          <input type="date" id="date" name="date" required="" />
+
+          <label for="time">Время </label>
+          <input type="time" id="time" name="time" required="" />
+
+          <button type="button" id="submitFormButton">Записаться</button>
+        </form>
+      </section>
+    </footer>
+    <script src="scripts/scripts.js"></script>
+    <script src="scripts/MainMenu.js"></script>
+  </body>
+</html>

@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<Masters>
+  <User>
+    <Name> — Ильясеевич Рома</Name>
+    <Inform>&quot;Отличный салон! Очень доволен результатом.&quot;</Inform>
+  </User>
+  <User>
+    <Name>— Карпович Влад</Name>
+    <Inform>&quot;Профессиональные мастера и приятная атмосфера.&quot;</Inform>
+  </User>
+  <User>
+    <Name>— Первушин Артём</Name>
+    <Inform>&quot;Рекомендую всем! Отличное качество работы.&quot;</Inform>
+  </User>
+  <User>
+    <Name>— Кириленко Ангелина</Name>
+    <Inform>&quot;Салон Супер! Обязательно туда ещё вернусь)&quot;</Inform>
+  </User>
+  <User>
+    <Name>— Граховская Каролина</Name>
+    <Inform>&quot;Хороший салон, приятные по общению мастера, атмосфера на высоте! За качественной
+      тату только сюда!&quot;</Inform>
+  </User>
+</Masters>

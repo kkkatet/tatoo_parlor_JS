@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IᑎKᐯIᗷE</title>
+    <link rel="stylesheet" href="styles\index.css" />
+    <link rel="stylesheet" href="styles\styles.css" />
+  </head>
+
+  <body>
+    <header class="page-container">
+      <div class="header-wrapper">
+        <svg
+          class="logo"
+          width="160"
+          height="40"
+          xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="30" font-family="Manrope" fill="white" font-size="40">
+            IᑎKᐯIBE
+          </text>
+        </svg>
+
+        <!-- Бургер-иконка -->
+        <div class="burger" id="burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <!-- Навигация -->
+        <nav class="nav" id="mainNav">
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li>
+              <p class="nav-title mobile" id="mastersToggle">Мастера</p>
+              <a href="masters.html" class="nav-title desktop">Мастера</a>
+              <ul class="sub-menu" id="subMenu">
+                <li class="cell"><a href="katya.html">Мастер Катя</a></li>
+                <li class="cell"><a href="albina.html">Мастер Альбина</a></li>
+                <li class="cell"><a href="denis.html">Мастер Денис</a></li>
+                <li class="cell"><a href="dima.html">Мастер Дима</a></li>
+                <li class="cell"><a class="mobile" href="masters.html">Подробнее</a></li>
+              </ul>
+            </li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+      <div class="background-container">
+        <div class="text-overlay">
+          <section class="welcome page-container">
+            <h1>Стань лучше с <span class="default">IᑎKᐯIBE</span></h1>
+            <p>опыт. совесть. искусство. мы точно знаем как надо!</p>
+          </section>
+        </div>
+      </div>
+      <div style="margin-top: 40px" class="text page-container">
+        <p>
+          Татуировка сегодня – уже не просто «картинка на теле», это способ
+          самовыражения, уникальный аксессуар, указывающий на интересы, хобби
+          или предпочтения человека. Для многих людей тату имеет сакральный
+          смысл, часто выбираются рисунки, несущие окружению открытые или
+          скрытые послания. Татуировка может стать вызовом, символом, призывом,
+          фиксацией какого-то события или просто украшением тела для привлечения
+          внимания.
+        </p>
+
+        <p>
+          Пройдя длинный путь эволюции, татуировка претерпела множество
+          трансформаций и модификация, как смысла самого явления, так и техник
+          исполнения. Сейчас тату — это абсолютно безопасная процедура
+          декоративной модификации тела доступная каждому.
+        </p>
+      </div>
+      <section class="reviews page-container">
+        <h1 class="section-header">отзывы наших клиентов</h1>
+        <div class="review">
+          <blockquote id="Comment"></blockquote>
+          <p id="name"></p>
+        </div>
+        <div class="review">
+          <blockquote id="Comment"></blockquote>
+          <p id="name"></p>
+        </div>
+        <div class="review">
+          <blockquote id="Comment"></blockquote>
+          <p id="name"></p>
+        </div>
+        <div class="review">
+          <blockquote id="Comment"></blockquote>
+
+          <p id="name"></p>
+        </div>
+        <div class="review">
+          <blockquote id="Comment"></blockquote>
+
+          <p id="name"></p>
+        </div>
+      </section>
+
+      <div class="sertifickat page-container">
+        <h1 class="section-header">подарочные сертификаты</h1>
+        <div class="container">
+          <div class="text">
+            <p>
+              Подарочный сертификат на татуировку — это отличная идея для
+              подарка близкому человеку. Такой подарок точно запомнится надолго.
+              В студии татуировки IᑎKᐯIᗷE вы можете приобрести подарочный
+              сертификат на любую услугу и сумму, согласно прейскуранту студии.
+            </p>
+
+            <p>
+              По вашему желанию мы можем не указывать стоимость услуги в
+              сертификате. Сертификатом можно оплатить как всю стоимость услуги,
+              так и ее часть (например, в случае масштабных татуировок).
+            </p>
+          </div>
+          <div class="image">
+            <img src="https://images.fooby.ru/2/13/97/5648286" />
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="page-container">
+      <div class="contacts">
+        <svg class="logo" width="160" height="40"  xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="30" font-family="Manrope" fill="white"  font-size="40">IᑎKᐯIBE</text>
+        </svg>
+        <h1>контакты</h1>
+        <p>Адрес: Академика Высоцкого 9, 906</p>
+        <p>Телефон: +375(29)385-98-65</p>
+        <p>Email: inkvibe@tattoo.com</p>
+      </div>
+      <section class="appointment">
+        <h1>записаться на сеанс</h1>
+        <form id="appointmentForm">
+          <label for="master">ФИО</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Имя и фамилия"
+            required="" />
+          <label for="master">Телефон </label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="Номер телефона"
+            required="" />
+
+          <label for="master">Выбор мастера </label>
+          <select id="master" name="master" required="">
+            <option value="Катя">Катя (Vip-Sheyding)</option>
+            <option value="Альбина">Альбина (Реализм)</option>
+            <option value="Денис">Денис (Old School)</option>
+            <option value="Дима">Дима (Графика)</option>
+          </select>
+
+          <label for="date">Дата </label>
+          <input type="date" id="date" name="date" required="" />
+
+          <label for="time">Время </label>
+          <input type="time" id="time" name="time" required="" />
+
+          <button type="button" id="submitFormButton">Записаться</button>
+        </form>
+      </section>
+    </footer>
+    <script src="scripts/scripts.js"></script>
+    <script src="scripts/xmlParser.js"></script>
+    <script src="scripts/MainMenu.js"></script>
+  </body>
+</html>

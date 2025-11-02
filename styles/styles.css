@@ -1,0 +1,512 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Unbounded:wght@200..900&display=swap');
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Manrope, sans-serif;
+  background-color: #000; /* Черный цвет для контраста */
+  --color-accent: rgb(74, 106, 231);
+}
+
+h1,
+h2 {
+  font-family: Unbounded, sans-serif;
+}
+
+header {
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  border-bottom: 1px solid rgb(50, 50, 50);
+}
+.nav ul {
+  z-index: 2;
+}
+
+.glav {
+  color: white;
+  margin-top: 80px;
+  margin-bottom: 80px;
+}
+
+.glav p {
+  font-size: 25px;
+}
+
+.page-container {
+  padding-left: 200px;
+  padding-right: 200px;
+}
+
+.logo {
+  color: white;
+  font-size: 40px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.logo2 {
+  color: white;
+  font-size: 20px;
+  text-align: center;
+  background: #333;
+  padding: 10px;
+}
+.background-container {
+  position: relative;
+  background-image: url('https://avatars.mds.yandex.net/get-altay/13917922/2a00000191746724c309028d185333c52227/XXXL');
+  background-size: cover;
+  background-position: center;
+  height: 40vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.text-overlay {
+  text-align: center;
+  animation: fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px); /* Плавное появление снизу */
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.text-overlay h1 {
+  font-size: 2em;
+  margin: 0;
+}
+
+.text-overlay p {
+  margin: 10px 0 0;
+  font-size: 1.2em;
+}
+
+.welcome {
+  font-size: 40px;
+  color: white;
+  text-shadow: 1px 3px 3px rgba(0, 0, 0, 0.21);
+  text-align: center; /* Выравнивание по центру */
+}
+
+.welcome h1 {
+  font-weight: 400;
+}
+
+h1 {
+  font-weight: 400;
+}
+
+.welcome p {
+  font-family: Unbounded, sans-serif;
+  font-weight: 300;
+  font-size: 30px;
+}
+
+.welcome .default {
+  font-family: Manrope, sans-serif;
+  font-weight: 700;
+}
+
+.contacts {
+  color: white;
+}
+
+.contacts p {
+  color: rgb(150, 150, 150);
+}
+
+.appointment {
+  border-radius: 5px;
+  color: #fff;
+  padding: 20px;
+  border: 1px solid rgb(60, 60, 60);
+  border-radius: 0px;
+}
+
+.appointment h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.appointment form {
+  display: flex;
+  flex-direction: column;
+}
+
+input,
+select {
+  background: rgb(30, 30, 30);
+  color: white;
+  outline: 1px solid transparent;
+}
+
+input:focus,
+select:focus {
+  outline: 1px solid var(--color-accent);
+}
+
+footer h1 {
+  font-size: 30px;
+}
+
+.appointment label {
+  margin-bottom: 5px;
+  margin-left: 10px;
+  color: rgb(130, 130, 130);
+}
+
+.appointment input,
+.appointment select,
+.appointment button {
+  margin-bottom: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+.appointment button {
+  background: rgb(30, 30, 30);
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s ease;
+  background: var(--color-accent);
+  outline: 1px solid transparent;
+}
+
+.appointment button:hover {
+  outline: 1px solid var(--color-accent);
+  background: transparent;
+}
+
+footer {
+  border-top: 1px solid rgb(100, 100, 100);
+  background: rgba(0, 0, 0, 0.8);
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+footer h1,
+footer h3 {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+footer .logo,
+footer .logo * {
+  text-align: unset;
+  margin-bottom: 20px;
+  line-height: 1;
+  padding: 0;
+  margin-top: 0;
+}
+
+nav ul li {
+  display: inline;
+  margin: 0 10px;
+  color: #fff;
+  text-decoration: none;
+}
+
+a {
+  color: white; /* Основной цвет ссылки */
+  text-decoration: none;
+  transition: color 0.3s ease; /* Плавный переход цвета */
+}
+a:hover {
+  color: var(--color-accent); /* Цвет при наведении */
+}
+.map {
+  margin: 20px 10px;
+}
+
+.nav li {
+  position: relative;
+}
+
+h1.section-header {
+  text-align: center;
+  margin-bottom: 20px;
+  color: white;
+  font-size: 40px;
+}
+
+.sub-menu {
+  display: none;
+  position: absolute;
+  width: max-content;
+  left: 0px;
+  padding: 10px;
+  background: rgb(29, 29, 29);
+  backdrop-filter: blur(5px); /* Размытие фона */
+  flex-direction: column;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.nav li:hover > .sub-menu {
+  display: flex;
+  flex-direction: column;
+  width: max-content;
+}
+
+.sub-menu li {
+  border-radius: 3px;
+  display: block;
+  z-index: 1;
+  text-align: left;
+  padding: 5px 10px;
+}
+
+.sub-menu li a:hover {
+  color: unset;
+}
+
+.sub-menu li a {
+  width: 100%;
+}
+
+.sub-menu li a * {
+  margin: 0;
+}
+
+.sub-menu li:hover {
+  background: var(--color-accent);
+}
+
+.cell {
+  margin: 0px 0px;
+}
+
+/* ------- Адаптивный дизайн ------- */
+
+/* По умолчанию для мобильных (до 480px) */
+.page-container {
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.glav p {
+  font-size: 16px;
+}
+
+.container {
+  flex-direction: column;
+  gap: 40px;
+}
+
+footer {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* ≥ 480px */
+@media (min-width: 480px) {
+  .page-container {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+
+  .glav p {
+    font-size: 18px;
+  }
+}
+
+/* ≥ 720px */
+@media (min-width: 720px) {
+  .page-container {
+    padding-left: 80px;
+    padding-right: 80px;
+  }
+
+  .container {
+    flex-direction: row;
+    gap: 60px;
+  }
+
+  .glav p {
+    font-size: 20px;
+  }
+
+  footer {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    text-align: left;
+  }
+}
+
+/* ≥ 1080px */
+@media (min-width: 1080px) {
+  .page-container {
+    padding-left: 120px;
+    padding-right: 120px;
+  }
+
+  .glav p {
+    font-size: 22px;
+  }
+}
+
+/* ≥ 1440px */
+@media (min-width: 1440px) {
+  .page-container {
+    padding-left: 200px;
+    padding-right: 200px;
+  }
+
+  .glav p {
+    font-size: 25px;
+  }
+}
+
+/* ===== Бургер-меню ===== */
+.header-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.burger {
+  width: 30px;
+  height: 25px;
+  position: relative;
+  cursor: pointer;
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+  z-index: 1002;
+}
+
+.burger span {
+  display: block;
+  height: 3px;
+  background-color: white;
+  border-radius: 3px;
+  transition: all 0.3s ease-in-out;
+}
+
+.burger.active span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.burger.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.burger.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+@media (min-width: 768px) {
+  .mobile {
+    display: none;
+  }
+}
+
+/* === Mobile === */
+@media (max-width: 768px) {
+  .desktop {
+    display: none;
+  }
+  .burger {
+    display: flex;
+  }
+
+  .header-wrapper {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.9); /* как в header */
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgb(50, 50, 50);
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .nav.active {
+    display: flex;
+  }
+
+  .nav ul {
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+  }
+
+  .nav ul li {
+    display: block;
+    margin: 15px 0;
+    font-size: 22px;
+  }
+
+  .sub-menu {
+    display: none;
+    position: static;
+    padding: 10px 0 0;
+    background: none;
+    backdrop-filter: none;
+  }
+
+  .sub-menu li {
+    padding: 5px 0;
+  }
+
+  .nav-title {
+    cursor: pointer;
+  }
+
+  .sub-menu.show {
+    display: block;
+  }
+
+  .burger {
+    margin-left: auto;
+  }
+  .burger span {
+    background-color: white;
+  }
+
+  .background-container {
+    width: 100%;
+  }
+
+  .background-container h1 {
+    font-size: 30px;
+  }
+}

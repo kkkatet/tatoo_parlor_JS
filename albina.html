@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IᑎKᐯIᗷE</title>
+    <link rel="stylesheet" href="styles\portfolio.css">
+    <link rel="stylesheet" href="styles\styles.css" />
+</head>
+<body>
+  <header class="page-container">
+    <div class="header-wrapper">
+      <svg
+        class="logo"
+        width="160"
+        height="40"
+        xmlns="http://www.w3.org/2000/svg">
+        <text x="0" y="30" font-family="Manrope" fill="white" font-size="40">
+          IᑎKᐯIBE
+        </text>
+      </svg>
+
+      <!-- Бургер-иконка -->
+      <div class="burger" id="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <!-- Навигация -->
+      <nav class="nav" id="mainNav">
+        <ul>
+          <li><a href="index.html">Главная</a></li>
+          <li>
+            <p class="nav-title mobile" id="mastersToggle">Мастера</p>
+            <a href="masters.html" class="nav-title desktop">Мастера</a>
+            <ul class="sub-menu" id="subMenu">
+              <li class="cell"><a href="katya.html">Мастер Катя</a></li>
+              <li class="cell"><a href="albina.html">Мастер Альбина</a></li>
+              <li class="cell"><a href="denis.html">Мастер Денис</a></li>
+              <li class="cell"><a href="dima.html">Мастер Дима</a></li>
+              <li class="cell">
+                <a class="mobile" href="masters.html">Подробнее</a>
+              </li>
+            </ul>
+          </li>
+          <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+<main>
+  <div class="FormConsultation" id="formContainer">
+  <form class="consultation" id="formConsultation">
+          <span>Заполните форму 
+          для консультации со специалистом</span>
+          <label for="name">Имя</label>
+          <input type="text" id="name" name="name" required></input>
+          <label for="date">Дата </label>
+          <input type="date" id="date" name="date" required>
+          <label for="time">Время </label>
+          <input type="time" id="time" name="time" required>
+          <button type="button" id="submitFormButton">Записаться</button>
+          <button type="button" id="DisableActive">Закрыть</button>
+    </form>
+  </div>
+
+<div class="page-container">
+  <div class="container">
+  <div class="text">
+    <div class="naming">
+      <h1>Мастер Альбина</h1>
+    <h1 style="font-style: italic;" >Реализм</h1>
+    </div>
+    <hr/>
+    <div class="naming">
+      <img src="https://inkppl.com/assets/php/files/042024/050424-1436-608.JPG"/>
+    <div class="description">
+      <p>Альбина работает в стиле минималистичной графики с добавлением цвета. 
+        Предпочитает японские мотивы. Мастер имеет художественное образование 
+        и богатое воображение.</p>
+        <button type="button" id="consult">бесплатная консультация</button>
+    
+    </div>
+      </div>
+    
+    </div>
+  
+
+</div>
+</div>
+
+<hr/>
+<br/>
+
+<div class="photo page-container">
+<img src="https://avatars.mds.yandex.net/i?id=9357bb4f167059cb4c92be10e38e1d979a0d3223-10521504-images-thumbs&n=13" width="400px">
+<img src="https://avatars.mds.yandex.net/i?id=66b8545942a7a18437709d69eda6d255891ccce5b2b3effc-5490282-images-thumbs&n=13" width="400px">
+<img src="https://i.pinimg.com/originals/e6/71/15/e67115c3a02004e6e1867b614246b3d3.jpg" width="400px">
+</div>
+<div class="photo page-container">
+<img src="https://i.pinimg.com/736x/37/15/da/3715da8cdb5a31dcd7bd4a186ea900b3.jpg" width="400px">
+<img src="https://avatars.mds.yandex.net/i?id=2785480a75075266d37b13f29aa839ab8362f50e-5877126-images-thumbs&n=13" width="400px">
+<img src="https://avatars.mds.yandex.net/i?id=260a4dcf275b082d69355d3b071e305be15602a6-4445204-images-thumbs&n=13" width="400px">
+</div>
+<div class="photo page-container">
+<img src="https://i.pinimg.com/736x/20/ac/c8/20acc8f9db4494c408545a92244e9d8c.jpg" width="400px">
+<img src="https://i.pinimg.com/736x/1c/0c/3d/1c0c3d68fb13a0a60e25897b6fb7a160.jpg" width="400px">
+<img src="https://avatars.mds.yandex.net/i?id=e9c1711d28984656b9d1d83aec6f429df187d60e-12855278-images-thumbs&n=13" width="400px">
+</div>
+
+
+</main>
+   <footer class="page-container">
+  <div class="contacts">
+    <svg class="logo" width="160" height="40"  xmlns="http://www.w3.org/2000/svg">
+      <text x="0" y="30" font-family="Manrope" fill="white"  font-size="40">IᑎKᐯIBE</text>
+    </svg>
+    <h1>контакты</h1>
+    <p>Адрес: Академика Высоцкого 9, 906</p>
+    <p>Телефон: +375(29)385-98-65</p>
+    <p>Email: inkvibe@tattoo.com</p>
+  </div>
+  <section class="appointment">
+    <h1>записаться на сеанс</h1>
+    <form id="appointmentForm">
+      <label for="master">ФИО</label>
+      <input
+        type="text"
+        id="name"
+        name="name"
+        placeholder="Имя и фамилия"
+        required="" />
+      <label for="master">Телефон </label>
+      <input
+        type="tel"
+        id="phone"
+        name="phone"
+        placeholder="Номер телефона"
+        required="" />
+
+      <label for="master">Выбор мастера </label>
+      <select id="master" name="master" required="">
+        <option value="Катя">Катя (Vip-Sheyding)</option>
+        <option value="Альбина">Альбина (Реализм)</option>
+        <option value="Денис">Денис (Old School)</option>
+        <option value="Дима">Дима (Графика)</option>
+      </select>
+
+      <label for="date">Дата </label>
+      <input type="date" id="date" name="date" required="" />
+
+      <label for="time">Время </label>
+      <input type="time" id="time" name="time" required="" />
+
+      <button type="button" id="submitFormButton">Записаться</button>
+    </form>
+  </section>
+</footer>
+    <script src="scripts/scripts.js"></script>
+    <script src="scripts/MainMenu.js"></script>
+    <script>
+      sendForm('Альбина')
+    </script>
+</body>
+</html>

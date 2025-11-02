@@ -1,0 +1,165 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #000;
+
+  --color-accent: rgb(167, 121, 89);
+}
+
+header {
+  background: rgba(0, 0, 0, 0.8);
+  text-align: center;
+}
+.nav ul {
+  z-index: 2;
+}
+.logo {
+  color: white;
+  font-size: 50px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.logo2 {
+  color: white;
+  font-size: 20px;
+  text-align: center;
+  background: #333;
+  padding: 10px;
+}
+
+.background-container {
+  position: relative;
+  background-image: url('https://avatars.mds.yandex.net/get-altay/13917922/2a00000191746724c309028d185333c52227/XXXL');
+  background-size: cover;
+  background-position: center;
+  height: 40vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.reviews {
+  background: rgba(0, 0, 0, 1);
+  margin: 20px 0;
+  flex-wrap: w;
+}
+
+.review {
+  background: #272727;
+  padding: 20px;
+  margin-bottom: 10px;
+  border-radius: 20px;
+}
+
+.review blockquote {
+  color: white;
+  font-size: 20px;
+  font-family: Unbounded, Manrope, sans-serif;
+}
+
+.review p {
+  margin: 0;
+  color: #fff;
+  font-weight: 200;
+  text-align: right;
+  font-size: 20px;
+  font-family: Unbounded, Manrope, sans-serif;
+}
+nav ul li {
+  display: inline;
+  margin: 0 10px;
+  color: #fff;
+  text-decoration: none;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.text {
+  flex: 1;
+  color: white;
+  font-size: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 40px;
+  min-height: 100%;
+}
+
+.text p {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.image {
+  overflow: hidden;
+  min-height: 100%;
+}
+
+.image img {
+  max-height: 500px;
+  object-fit: cover;
+}
+
+.nav li {
+  position: relative;
+}
+
+.sub-menu {
+  display: none;
+  position: absolute;
+  width: max-content;
+  left: 0px;
+  padding: 10px;
+  background: rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(5px); /* Размытие фона */
+  flex-direction: column;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.nav li:hover > .sub-menu {
+  display: flex;
+  flex-direction: column;
+  width: max-content;
+}
+.sub-menu li {
+  border-radius: 5px;
+  display: block;
+  z-index: 1;
+  text-align: left;
+  padding: 5px 10px;
+}
+
+.sub-menu li a:hover {
+  color: unset;
+}
+
+.sub-menu li a {
+  width: 100%;
+}
+
+.sub-menu li a * {
+  margin: 0;
+}
+
+.sub-menu li:hover {
+  background: var(--color-accent);
+}
+
+.cell {
+  margin: 0px 0px;
+}
+
+@media (max-width: 768px) {
+  .image img {
+    width: 100%;
+  }
+}

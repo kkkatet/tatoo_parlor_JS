@@ -1,0 +1,297 @@
+.info {
+  padding: 20px;
+  margin: 0 200px;
+}
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.naming {
+  display: flex;
+  justify-content: space-between;
+}
+
+.naming h1 {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.naming p {
+  max-width: 60%;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.naming img {
+  max-width: 300px;
+  aspect-ratio: 1;
+  height: auto;
+  object-fit: cover;
+  border-radius: 100%;
+}
+
+.description {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: flex-end;
+}
+
+.description button,
+.consultation button {
+  background-color: transparent;
+  color: white;
+  outline: 1px solid gray;
+  border: none;
+  font-size: 27.5px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-family: Unbounded, sans-serif;
+  transition: 0.2s ease;
+  cursor: pointer;
+}
+
+.description button:hover {
+  outline: 1px solid var(--color-accent);
+  color: var(--color-accent);
+}
+
+.info h1 {
+  color: white;
+  font-size: 40px;
+}
+
+.text hr {
+  width: 100%;
+}
+
+.text {
+  color: white;
+  font-size: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-top: 60px;
+  margin-bottom: 60px;
+}
+
+.photo {
+  margin: 0 auto;
+  display: flex;
+  gap: 20px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.photo img {
+  width: calc(calc(100% / 3) - 40px);
+  aspect-ratio: 1;
+  object-fit: cover;
+  transition: 0.2s ease;
+  z-index: 0;
+  box-shadow: 0px 0px 0px 0px transparent;
+}
+
+.photo img:hover {
+  transform: scale(1.2);
+  z-index: 1;
+  border-radius: 20px;
+  box-shadow: 5px 5px 35px -21px rgba(0, 0, 0, 0.6);
+}
+
+.FormConsultation.active {
+  visibility: visible;
+}
+.FormConsultation .consultation.active {
+  margin-right: 25px;
+  margin-left: 25px;
+  display: flex;
+  z-index: 2;
+  height: 100%;
+  width: 80%;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  justify-content: center;
+  animation: 0.3s ease-in-out Opacityform;
+}
+@keyframes Opacityform {
+  0% {
+    transform: scale(0.8);
+    opacity: 0;
+    border: 1px solid var(--color-accent);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+    border: 1px solid #333;
+  }
+}
+.FormConsultation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  z-index: 1;
+  top: 10%;
+  left: 5%;
+  width: 90%;
+  height: 85vh;
+  border-radius: 15px;
+  visibility: hidden;
+}
+.FormConsultation .consultation {
+  display: none;
+  border: 1px solid #333;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(10px);
+  width: 100%;
+  gap: 10px;
+}
+
+.consultation span {
+  color: white;
+  font-family: Unbounded, sans-serif;
+  font-size: 30px;
+}
+
+.consultation > * {
+  width: 80%;
+}
+
+.consultation label {
+  margin-bottom: 5px;
+  margin-left: 10px;
+  color: rgb(130, 130, 130);
+}
+
+.consultation input,
+.consultation select,
+.consultation button {
+  margin-bottom: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+.consultation button {
+  background: rgb(30, 30, 30);
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s ease;
+  background: var(--color-accent);
+  outline: 1px solid transparent;
+}
+
+.consultation button:hover {
+  outline: 1px solid var(--color-accent);
+  background: transparent;
+}
+
+/* Планшеты (до 1024px) */
+@media (max-width: 1024px) {
+  .info {
+    margin: 0 50px;
+  }
+
+  .photo img {
+    width: calc(50% - 20px);
+  }
+
+  .description {
+    align-items: flex-start;
+  }
+
+  .naming {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .naming p {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .naming img {
+    max-width: 250px;
+  }
+}
+
+@media (max-width: 768px) {
+  @keyframes Opacityform {
+    0% {
+      margin-bottom: -1800px;
+    }
+    100% {
+      margin-bottom: 0;
+    }
+  }
+  .info {
+    margin: 0 20px;
+    padding: 10px;
+  }
+
+  .text {
+    font-size: 16px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+  }
+
+  .description button {
+    font-size: 20px;
+    padding: 8px 16px;
+  }
+
+  .photo {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .photo img {
+    width: 90%;
+  }
+
+  .FormConsultation {
+    left: 0;
+    width: 100%;
+    height: unset;
+    bottom: -100%;
+  }
+
+  .FormConsultation .consultation {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .consultation > * {
+    width: 100%;
+  }
+
+  .FormConsultation .consultation.active {
+    margin: 0;
+    width: 100%;
+    padding: 10px;
+    justify-content: flex-start;
+    animation: 0.5s ease-in-out Opacityform;
+  }
+
+  .FormConsultation .consultation span {
+    font-size: 24px;
+  }
+
+  .FormConsultation .consultation label {
+    font-size: 18px;
+  }
+
+  .FormConsultation .consultation input,
+  .FormConsultation .consultation button {
+    font-size: 18px;
+    width: 100%;
+  }
+}

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IᑎKᐯIᗷE</title>
+    <link rel="stylesheet" href="styles\contacts.css" />
+    <link rel="stylesheet" href="styles\styles.css" />
+  </head>
+  <body>
+    <header class="page-container">
+      <div class="header-wrapper">
+        <svg
+          class="logo"
+          width="160"
+          height="40"
+          xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="30" font-family="Manrope" fill="white" font-size="40">
+            IᑎKᐯIBE
+          </text>
+        </svg>
+
+        <!-- Бургер-иконка -->
+        <div class="burger" id="burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <!-- Навигация -->
+        <nav class="nav" id="mainNav">
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li>
+              <p class="nav-title mobile" id="mastersToggle">Мастера</p>
+              <a href="masters.html" class="nav-title desktop">Мастера</a>
+              <ul class="sub-menu" id="subMenu">
+                <li class="cell"><a href="katya.html">Мастер Катя</a></li>
+                <li class="cell"><a href="albina.html">Мастер Альбина</a></li>
+                <li class="cell"><a href="denis.html">Мастер Денис</a></li>
+                <li class="cell"><a href="dima.html">Мастер Дима</a></li>
+                <li class="cell">
+                  <a class="mobile" href="masters.html">Подробнее</a>
+                </li>
+              </ul>
+            </li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="background-container">
+        <div class="text-overlay">
+          <section class="welcome">
+            <h1>Контактная информация</h1>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <div class="text page-container">
+      <div>
+        <p>Адрес: Академика Высоцкого 9, 906</p>
+        <p>Телефон: +375(29)385-98-65</p>
+        <p>Email: inkvibe@tattoo.com</p>
+        <p>Ежедневно с 11:00 до 19:00</p>
+      </div>
+
+      <div class="warning">
+        <h2>Внимание!</h2>
+        <p>
+          Во избежание недоразумений всегда предупреждайте нас о своем визите.
+        </p>
+      </div>
+    </div>
+
+    <div class="page-container">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2348.758511851731!2d27.669511486729952!3d53.93603400252742!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46dbceb8c0c62aa9%3A0x65879de0b22928ca!2z0YPQuy4g0JDQutCw0LTQtdC80LjQutCwINCS0YvRgdC-0YbQutC-0LPQviA5LCDQnNC40L3RgdC6LCDQnNC40L3RgdC60LDRjyDQvtCx0LvQsNGB0YLRjA!5e0!3m2!1sru!2sby!4v1742481792064!5m2!1sru!2sby"
+        style="border: 0; border-radius: 10px"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <footer class="page-container">
+      <div class="contacts">
+        <svg
+          class="logo"
+          width="160"
+          height="40"
+          xmlns="http://www.w3.org/2000/svg">
+          <text x="0" y="30" font-family="Manrope" fill="white" font-size="40">
+            IᑎKᐯIBE
+          </text>
+        </svg>
+        <h1>контакты</h1>
+        <p>Адрес: Академика Высоцкого 9, 906</p>
+        <p>Телефон: +375(29)385-98-65</p>
+        <p>Email: inkvibe@tattoo.com</p>
+      </div>
+      <section class="appointment">
+        <h1>записаться на сеанс</h1>
+        <form id="appointmentForm">
+          <label for="master">ФИО</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Имя и фамилия"
+            required="" />
+          <label for="master">Телефон </label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="Номер телефона"
+            required="" />
+
+          <label for="master">Выбор мастера </label>
+          <select id="master" name="master" required="">
+            <option value="Катя">Катя (Vip-Sheyding)</option>
+            <option value="Альбина">Альбина (Реализм)</option>
+            <option value="Денис">Денис (Old School)</option>
+            <option value="Дима">Дима (Графика)</option>
+          </select>
+
+          <label for="date">Дата </label>
+          <input type="date" id="date" name="date" required="" />
+
+          <label for="time">Время </label>
+          <input type="time" id="time" name="time" required="" />
+
+          <button type="button" id="submitFormButton">Записаться</button>
+        </form>
+      </section>
+    </footer>
+    <script src="scripts/scripts.js"></script>
+    <script src="scripts/MainMenu.js"></script>
+  </body>
+</html>
